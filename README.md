@@ -73,7 +73,7 @@ cd ~/...
 
 - Dica:
 Se você usa Windows e o cmd te confunde
-  - Abra o Explorador de Arquivos e navegue até a pasta notas-atletas na sua Área de Trabalho.
+  - Abra o Explorador de Arquivos e navegue até a pasta notas-atletas.
   - Clique na barra de endereços no topo (onde mostra o caminho completo).
   - Apague o caminho e digite cmd. Aperte Enter. Isso abrirá o Prompt de Comando diretamente na pasta do seu projeto.
 
